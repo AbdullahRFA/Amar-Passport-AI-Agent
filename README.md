@@ -80,9 +80,9 @@ A reliable readiness assistant should:
 
 ### Watch the Full Video
 
-[![AI-Powered LinkedIn Post Generator - Watch Demo](https://img.youtube.com/vi/bhtBWMV7fpg/maxresdefault.jpg)](https://www.youtube.com/watch?v=bhtBWMV7fpg)
+[![AI-Powered LinkedIn Post Generator - Watch Demo](https://img.youtube.com/vi/LWscgN9rXfk/maxresdefault.jpg)](https://www.youtube.com/watch?v=LWscgN9rXfk)
 
-**[▶ Watch the Project Demonstration on YouTube](https://youtu.be/bhtBWMV7fpg)**
+**[▶ Watch the Project Demonstration on YouTube](https://youtu.be/LWscgN9rXfk)**
 
 ## 🎯 Project Objectives
 
