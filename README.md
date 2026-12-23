@@ -76,6 +76,13 @@ A reliable readiness assistant should:
 6. Explain the results in a language applicants can understand.
 
 ---
+## Project Demonstration
+
+### Watch the Full Video
+
+[![AI-Powered LinkedIn Post Generator - Watch Demo](https://img.youtube.com/vi/bhtBWMV7fpg/maxresdefault.jpg)](https://www.youtube.com/watch?v=bhtBWMV7fpg)
+
+**[▶ Watch the Project Demonstration on YouTube](https://youtu.be/bhtBWMV7fpg)**
 
 ## 🎯 Project Objectives
 
