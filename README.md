@@ -38,6 +38,14 @@ It also includes an official website scraping attempt with a local knowledge-bas
 - [Author](#-author)
 
 ---
+## Project Demonstration
+
+### Watch the Full Video
+
+[![AI-Powered LinkedIn Post Generator - Watch Demo](https://img.youtube.com/vi/LWscgN9rXfk/maxresdefault.jpg)](https://www.youtube.com/watch?v=LWscgN9rXfk)
+
+**[▶ Watch the Project Demonstration on YouTube](https://youtu.be/LWscgN9rXfk)**
+---
 
 ## 🎯 Project Overview
 
@@ -76,13 +84,7 @@ A reliable readiness assistant should:
 6. Explain the results in a language applicants can understand.
 
 ---
-## Project Demonstration
 
-### Watch the Full Video
-
-[![AI-Powered LinkedIn Post Generator - Watch Demo](https://img.youtube.com/vi/LWscgN9rXfk/maxresdefault.jpg)](https://www.youtube.com/watch?v=LWscgN9rXfk)
-
-**[▶ Watch the Project Demonstration on YouTube](https://youtu.be/LWscgN9rXfk)**
 
 ## 🎯 Project Objectives
 
